@@ -1,4 +1,5 @@
 # 地上　*はじまりの森*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/1/index.html)
 
 _このステージでは CODE が使えない_
 
@@ -6,6 +7,7 @@ _このステージでは CODE が使えない_
 
 
 # 地下 1階　*CODE の 魔法*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/2/index.html)
 
 _おちている本を拾うと CODE が使えるようになる_
 
@@ -19,6 +21,7 @@ _おちている本を拾うと CODE が使えるようになる_
 
 
 # 地下 2階　*おかしな行き止まり*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/3/index.html)
 
 ![](https://assets.feeles.com/thumbnail/af65f2eb8e5806ebb6964fccadeb9e72.jpg)
 
@@ -28,6 +31,7 @@ _おちている本を拾うと CODE が使えるようになる_
 [stair](https://github.com/hackforplay/hack-rpg/wiki/stair) | かいだん。はじめは透明になっている
 
 # 地下 3階　*迷宮(1)*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/4/index.html)
 
 ![](https://assets.feeles.com/thumbnail/822f40f2813f2b036ca6b9d911056f73.jpg)
 
@@ -49,6 +53,7 @@ _おちている本を拾うと CODE が使えるようになる_
 
 
 # 地下 3階　*迷宮(2)*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/5/index.html)
 
 ![](https://assets.feeles.com/thumbnail/4abd973a87270f925ce3882d78f547f6.jpg)
 
@@ -71,6 +76,7 @@ _おちている本を拾うと CODE が使えるようになる_
 
 
 # 地下 3階　*迷宮(3)*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/6/index.html)
 
 ![](https://assets.feeles.com/thumbnail/f93af8ef3d03051b7ca1a3a9985f2376.jpg)
 
@@ -107,6 +113,7 @@ _森を抜けると、エンディングになる_
 
 
 # EXTRA STAGE *神殿*
+[ここからプレイする](https://feeles.github.io/IDE/dist/hack-rpg.html#/stages/7/index.html)
 
 _このステージでは CODE が使えない_  
 _男の子に話しかけると、転移装置の封印を解いてとお願いされる_
